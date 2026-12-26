@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="185" height="185" viewBox="0 0 185 185" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="app icon 2">
+<rect width="185" height="185" rx="27.75" fill="#FDF8FE"/>
+<rect id="Rectangle 74" x="35.864" y="55.906" width="99.1054" height="99.1054" rx="11.0117" transform="rotate(-18.186 35.864 55.906)" fill="#8E7BFF"/>
+<g id="Rectangle 69">
+</g>
+<g clip-path="url(#glass)"><g filter="url(#blur)"><rect x="-60" y="-60" width="305" height="305" fill="#FDF8FE"/><rect x="35.864" y="55.906" width="99.1054" height="99.1054" rx="11.0117" transform="rotate(-18.186 35.864 55.906)" fill="#8E7BFF"/></g></g><rect id="Rectangle 73" data-figma-bg-blur-radius="43.8447" x="24.329" y="51.0796" width="108.634" height="108.634" rx="10.2701" fill="#BBE6EC" fill-opacity="0.02" stroke-width="1.4832" stroke="#F5EEFE"/>
+<g id="Group 30">
+<path id="Subtract" d="M68.848 83.7058C73.3825 75.8519 84.7187 75.8519 89.2532 83.7058L112.312 123.643C116.846 131.497 111.178 141.314 102.109 141.314H101.361L90.4788 122.818L79.597 141.314H55.9925C46.9238 141.314 41.256 131.497 45.7903 123.643L68.848 83.7058ZM67.6243 122.818H90.4778L79.0511 103.026L67.6243 122.818Z" fill="#FDF8FE"/>
+<path id="Rectangle 75" d="M64.113 72.6965C65.3492 70.5553 68.0872 69.8217 70.2284 71.0579L83.3604 78.6397L66.3514 105.736L56.545 90.7119C55.6228 89.299 55.5733 87.4877 56.4169 86.0266L64.113 72.6965Z" fill="#FDF8FE"/>
+</g>
+</g>
+<defs><clipPath id="glass"><rect x="24.329" y="51.0796" width="108.634" height="108.634" rx="10.2701"/></clipPath><filter id="blur" filterUnits="userSpaceOnUse" x="-60" y="-60" width="305" height="305" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="21.92"/></filter></defs>
+</svg>
